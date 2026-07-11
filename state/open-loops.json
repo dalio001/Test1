@@ -1,0 +1,61 @@
+{
+  "_readme": "Every request sent to someone else lives here until resolved. /follow-up reads and updates this file. Keep descriptions role-based (no full names, no case numbers) while this repo is public.",
+  "loops": [
+    {
+      "id": "credential-certificate",
+      "what": "Course-completion certificate must be sent by the school directly to the recognition authority (self-submitted copy was rejected). Requested forwarding on 2026-07-01.",
+      "channel": "email",
+      "thread_query": "subject:(Teilnahmebescheinigung) newer_than:60d",
+      "language": "de",
+      "opened": "2026-07-01",
+      "last_chased": "2026-07-01",
+      "chase_count": 1,
+      "chase_after": "2026-07-13",
+      "deadline": "2026-08-11",
+      "escalation": "Call the school office directly; if no movement within a week, contact the authority caseworker by phone and ask what they have received",
+      "status": "waiting"
+    },
+    {
+      "id": "payroll-documents",
+      "what": "Missing payslips and annual tax statement from employer HR. Requested 2026-04-15, chased 2026-04-22 and 2026-05-13, escalated 2026-05-13.",
+      "channel": "email",
+      "thread_query": "subject:(Gehaltsabrechnungen OR Lohnsteuerbescheinigung) newer_than:120d",
+      "language": "de",
+      "opened": "2026-04-15",
+      "last_chased": "2026-05-13",
+      "chase_count": 3,
+      "chase_after": "2026-07-14",
+      "deadline": null,
+      "escalation": "Already escalated once to HR management; next step is an in-person visit to the HR office",
+      "status": "waiting"
+    },
+    {
+      "id": "funnel-domain-validation",
+      "what": "Dedicated-domain validation failure on the funnel/email platform, blocking email marketing on own domain. Ticket opened 2026-06-08, chased 2026-06-13 and 2026-06-15.",
+      "channel": "email",
+      "thread_query": "subject:(\"Domain Validation\") newer_than:90d",
+      "language": "en",
+      "opened": "2026-06-08",
+      "last_chased": "2026-06-15",
+      "chase_count": 2,
+      "chase_after": "2026-07-13",
+      "deadline": null,
+      "escalation": "Raise it in the community's weekly live call instead of the ticket queue; ask for a named engineer",
+      "status": "waiting"
+    },
+    {
+      "id": "monthly-supply-order",
+      "what": "Monthly supply order — after each order, shipping confirmation must be requested. Recurs around the 6th of each month.",
+      "channel": "email",
+      "thread_query": "subject:(Versorgung OR bestellen) newer_than:40d",
+      "language": "de",
+      "opened": "2026-07-06",
+      "last_chased": null,
+      "chase_count": 0,
+      "chase_after": "2026-07-15",
+      "deadline": null,
+      "escalation": "Phone call to the account representative",
+      "status": "waiting"
+    }
+  ]
+}

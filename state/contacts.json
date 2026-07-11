@@ -1,0 +1,13 @@
+{
+  "_readme": "PRIVATE DATA — fill real addresses only after making this repo private. /recurring-emails and /follow-up resolve recipients from here ONLY, never from memory (hand-typed addresses have bounced before).",
+  "contacts": [
+    { "id": "work-site-lead", "role": "Site lead (handover notes recipient)", "email": "" },
+    { "id": "work-planning-lead", "role": "Planning lead (shift payout)", "email": "" },
+    { "id": "work-deputy-lead", "role": "Deputy lead (shift payout, absences)", "email": "" },
+    { "id": "work-hr", "role": "HR contact", "email": "" },
+    { "id": "work-own", "role": "Own work address (self-sent handover notes)", "email": "" },
+    { "id": "school-office", "role": "School administration (certificates, absences)", "email": "" },
+    { "id": "supplier-rep", "role": "Medical supply account representative", "email": "" },
+    { "id": "authority-caseworker", "role": "Recognition authority caseworker", "email": "" }
+  ]
+}

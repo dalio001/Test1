@@ -1,0 +1,14 @@
+{
+  "_readme": "Machine-held content ledgers. /content-week reads this before planning and writes back after scheduling. Cooldowns: themes 30d, props 30d, story_arcs 90d, comment_words 14d. Entries past their 'until' date are available again.",
+  "themes": [
+    { "item": "soap from ashes", "used": "2026-07-07", "until": "2026-08-06" },
+    { "item": "sharpening / keeping your own edge", "used": "2026-07-08", "until": "2026-08-07" },
+    { "item": "bone broth / bones you bin", "used": "2026-07-09", "until": "2026-08-08" },
+    { "item": "fermentation / gut in a crock", "used": "2026-07-11", "until": "2026-08-10" },
+    { "item": "digital silence / sit in the silence", "used": "2026-07-11", "until": "2026-08-10" },
+    { "item": "a man's word", "used": "2026-07-12", "until": "2026-08-11" }
+  ],
+  "props": [],
+  "story_arcs": [],
+  "comment_words": []
+}

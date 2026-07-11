@@ -1,0 +1,22 @@
+{
+  "_readme": "The WIP limit is 2. /weekly-review checks this every week. Starting anything new requires finishing or killing one of these first — and recording it in the scorecard.",
+  "wip": [
+    {
+      "project": "Pure Living Zone funnel",
+      "definition_of_done": "Capture → email → offer chain live and verified with a test lead; first affiliate click attributed",
+      "started": "2026-01-30"
+    },
+    {
+      "project": "PLZ Social Planner",
+      "definition_of_done": "Own posting runs 30 days with zero silent failures; first external user onboarded",
+      "started": "2026-05-01"
+    }
+  ],
+  "parked": [
+    "comment-to-DM automation tool (resume only after email capture is live)",
+    "money-manager",
+    "pc-remote-controller",
+    "Content-planner-",
+    "new courses / prompt kits (consume only what serves the current WIP)"
+  ]
+}
